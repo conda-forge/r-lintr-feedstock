@@ -3,7 +3,7 @@
 
 package:
   name: r-lintr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 54144e68b70289edff7eed4fc8d00efacd1ddd51c032dc1e88bfb657c10a89dc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
